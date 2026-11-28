@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:32:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:17:35 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Břetislav I.: český Achilles, který unesl nevěstu i ostatky svatého Vojtěcha</title>
+      <link>https://www.mincmistr.cz/blog/bretislav-i-cesky-achilles--ktery-unesl-nevestu-i-ostatky-svateho-vojtecha/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/bretislav-i-cesky-achilles--ktery-unesl-nevestu-i-ostatky-svateho-vojtecha/</guid>
+      <pubDate>Sat, 28 Nov 2026 17:47:51 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/br__etislav_i._c__esky___achilles__ktery___unesl_neve__stu_i_ostatky_svate__ho_vojte__cha.png" alt="" /><p>Když v listopadu 1034 zemřel kníže Oldřich, zůstali z Přemyslovců na svobodě a ve hře o moc, nepočítáme-li malé děti, jen dva muži: jeho slepý a zmrza...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/br__etislav_i._c__esky___achilles__ktery___unesl_neve__stu_i_ostatky_svate__ho_vojte__cha.png" length="0" type="image/png" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/br__etislav_i._c__esky___achilles__ktery___unesl_neve__stu_i_ostatky_svate__ho_vojte__cha.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/br__etislav_i._c__esky___achilles__ktery___unesl_neve__stu_i_ostatky_svate__ho_vojte__cha.png" />
+    </item>
     <item>
       <title>Kleopatra a Antonius: red flag vyražený do stříbra</title>
       <link>https://www.mincmistr.cz/blog/kleopatra-a-antonius--red-flag-vyrazeny-do-stribra/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" length="0" type="image/jpeg" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" />
-    </item>
-    <item>
-      <title>Konečně pořádek ve vaší sbírce: představujeme OutOfDark</title>
-      <link>https://www.mincmistr.cz/tipy-triky/konecne-poradek-ve-vasi-sbirce--predstavujeme-outofdark/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/tipy-triky/konecne-poradek-ve-vasi-sbirce--predstavujeme-outofdark/</guid>
-      <pubDate>Thu, 11 Jun 2026 15:09:54 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/konec__ne___por__a__dek_ve_vas__i___sbi__rce_pr__edstavujeme_outofdark.png" alt="" /><p>Kolik mincí vlastně mám? Kde jsou fotky té poslední? Za kolik jsem ji tenkrát koupil – a jakou hodnotu má celá sbírka dnes? Ve zkratce OutOfDark...</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/konec__ne___por__a__dek_ve_vas__i___sbi__rce_pr__edstavujeme_outofdark.png" length="0" type="image/png" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/konec__ne___por__a__dek_ve_vas__i___sbi__rce_pr__edstavujeme_outofdark.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/konec__ne___por__a__dek_ve_vas__i___sbi__rce_pr__edstavujeme_outofdark.png" />
     </item>
   </channel>
 </rss>
