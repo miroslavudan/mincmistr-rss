@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:57:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:36:44 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Katoličtí králové Isabela I. Kastilská a Ferdinand II. Aragonský</title>
+      <link>https://www.mincmistr.cz/blog/katolicti-kralove-isabela-i--kastilska-a-ferdinand-ii--aragonsky/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/katolicti-kralove-isabela-i--kastilska-a-ferdinand-ii--aragonsky/</guid>
+      <pubDate>Sun, 06 Dec 2026 17:30:54 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/katolic__ti___kra__love___isabela_i._kastilska___a_ferdinand_ii._aragonsky__.png" alt="" /><p>Na podzim roku 1469 putovala z Aragonie do Kastilie skupinka mužů vydávajících se za obchodníky. Podle kronikáře Alfonsa de Palencia, který cestu zaži...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/katolic__ti___kra__love___isabela_i._kastilska___a_ferdinand_ii._aragonsky__.png" length="0" type="image/png" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/katolic__ti___kra__love___isabela_i._kastilska___a_ferdinand_ii._aragonsky__.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/katolic__ti___kra__love___isabela_i._kastilska___a_ferdinand_ii._aragonsky__.png" />
+    </item>
     <item>
       <title>Břetislav I.: český Achilles, který unesl nevěstu i ostatky svatého Vojtěcha</title>
       <link>https://www.mincmistr.cz/blog/bretislav-i-cesky-achilles--ktery-unesl-nevestu-i-ostatky-svateho-vojtecha/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/otto_von_bismarck_kancle__r____ktery___krvi___a_z__elezem_sjednotil_ne__mecko.png" length="0" type="image/png" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/otto_von_bismarck_kancle__r____ktery___krvi___a_z__elezem_sjednotil_ne__mecko.png" medium="image" type="image/png" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/otto_von_bismarck_kancle__r____ktery___krvi___a_z__elezem_sjednotil_ne__mecko.png" />
-    </item>
-    <item>
-      <title>Boleslav I.: bratrovrah, který pomohl zrodit český stát</title>
-      <link>https://www.mincmistr.cz/blog/boleslav-i-bratrovrah--ktery-pomohl-zrodit-cesky-stat/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/blog/boleslav-i-bratrovrah--ktery-pomohl-zrodit-cesky-stat/</guid>
-      <pubDate>Sun, 14 Jun 2026 09:19:20 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" alt="" /><p>Když dnes vyjdete na Václavské náměstí, díváte se na jezdeckou sochu světce, který se stal jedním z nejpevnějších symbolů českých dějin. Kdyby ale čes...</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/boleslav_i.-_bratrovrah__ktery___pomohl_zrodit_c__esky___sta__t.jpg" />
     </item>
   </channel>
 </rss>
