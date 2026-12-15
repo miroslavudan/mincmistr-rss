@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:21:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:33:50 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kartágo: vzestup a pád obchodní velmoci, která vyzvala Řím</title>
+      <link>https://www.mincmistr.cz/blog/kartago--vzestup-a-pad-obchodni-velmoci--ktera-vyzvala-rim/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/kartago--vzestup-a-pad-obchodni-velmoci--ktera-vyzvala-rim/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:54:02 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kartago-hero.jpg" alt="" /><p>Když Římané na jaře roku 146 před naším letopočtem po šesti dnech bojů v ulicích dobyli Kartágo, zanikl s ním i kartáginský stát. Od založení města po...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kartago-hero.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kartago-hero.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kartago-hero.jpg" />
+    </item>
     <item>
       <title>Ladislav Pohrobek: dědic tří zemí ve stínu mocných</title>
       <link>https://www.mincmistr.cz/blog/ladislav-pohrobek--dedic-tri-zemi-ve-stinu-mocnych/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/josef_i._zapomenuty___habsburk__ktery___zme__nil_rovnova__hu_evropy.png" length="0" type="image/png" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/josef_i._zapomenuty___habsburk__ktery___zme__nil_rovnova__hu_evropy.png" medium="image" type="image/png" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/josef_i._zapomenuty___habsburk__ktery___zme__nil_rovnova__hu_evropy.png" />
-    </item>
-    <item>
-      <title>Princ Evžen Savojský: meč Habsburků, který změnil tvář Evropy</title>
-      <link>https://www.mincmistr.cz/blog/princ-evzen-savojsky--mec-habsburku--ktery-zmenil-tvar-evropy/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/blog/princ-evzen-savojsky--mec-habsburku--ktery-zmenil-tvar-evropy/</guid>
-      <pubDate>Tue, 14 Jul 2026 15:59:10 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/princ_evz__en_savojsky___mec___habsburku____ktery___zme__nil_tva__r___evropy.png" alt="" /><p>V únoru 1683 stál před francouzským králem drobný, nevzhledný devatenáctiletý mladík a žádal o velení nad jízdní rotou. Ludvík XIV. ho odmítl s pohrdá...</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/princ_evz__en_savojsky___mec___habsburku____ktery___zme__nil_tva__r___evropy.png" length="0" type="image/png" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/princ_evz__en_savojsky___mec___habsburku____ktery___zme__nil_tva__r___evropy.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/princ_evz__en_savojsky___mec___habsburku____ktery___zme__nil_tva__r___evropy.png" />
     </item>
   </channel>
 </rss>
