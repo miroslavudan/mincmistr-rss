@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:02:45 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ježíš Kristus: kazatel z Galileje, který změnil svět</title>
+      <link>https://www.mincmistr.cz/blog/jezis-kristus--kazatel-z-galileje--ktery-zmenil-svet/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/jezis-kristus--kazatel-z-galileje--ktery-zmenil-svet/</guid>
+      <pubDate>Wed, 23 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/jez__i__s___kristus_kazatel_z_galileje__ktery___zme__nil_sve__t.png" alt="" /><p>Kdo byl Ježíš Kristus? Odpověď závisí na tom, koho se zeptáte – teologa, historika, nebo sběratele starověkých mincí. Pro každého z nich má ta otázka ...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/jez__i__s___kristus_kazatel_z_galileje__ktery___zme__nil_sve__t.png" length="0" type="image/png" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/jez__i__s___kristus_kazatel_z_galileje__ktery___zme__nil_sve__t.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/jez__i__s___kristus_kazatel_z_galileje__ktery___zme__nil_sve__t.png" />
+    </item>
     <item>
       <title>Jindřich VIII.: král šesti manželek, který znehodnotil vlastní minci</title>
       <link>https://www.mincmistr.cz/blog/jindrich-viii-kral-sesti-manzelek--ktery-znehodnotil-vlastni-minci/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" length="0" type="image/png" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" medium="image" type="image/png" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" />
-    </item>
-    <item>
-      <title>Kardinál Richelieu: skutečný muž za Dumasovým padouchem</title>
-      <link>https://www.mincmistr.cz/blog/kardinal-richelieu--dumasuv-padouch-a-architekt-moderni-francie/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/blog/kardinal-richelieu--dumasuv-padouch-a-architekt-moderni-francie/</guid>
-      <pubDate>Sun, 02 Aug 2026 19:36:07 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kardina__l_richelieu_dumasu__v_padouch_a_architekt_moderni___francie.png" alt="" /><p>Když 5. prosince 1793 vtrhl revoluční dav do kaple Sorbonny, obracel svůj hněv proti jednomu z nejvýraznějších symbolů monarchie a starého režimu. Kar...</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kardina__l_richelieu_dumasu__v_padouch_a_architekt_moderni___francie.png" length="0" type="image/png" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kardina__l_richelieu_dumasu__v_padouch_a_architekt_moderni___francie.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kardina__l_richelieu_dumasu__v_padouch_a_architekt_moderni___francie.png" />
     </item>
   </channel>
 </rss>
