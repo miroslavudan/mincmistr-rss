@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:03:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:02:49 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Historie Kremnické mincovny v patnácti ikonických mincích</title>
+      <link>https://www.mincmistr.cz/blog/historie-kremnicke-mincovny-v-patnacti-ikonickych-mincich/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/historie-kremnicke-mincovny-v-patnacti-ikonickych-mincich/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:15:46 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kremnicka-mincovna-hero-v4.jpg" alt="" /><p>Když 16. prosince 1918 přišli zástupci nového československého státu převzít Kremnickou mincovnu, našli v ní pokladnu s 36 009 rakousko-uherskými koru...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kremnicka-mincovna-hero-v4.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kremnicka-mincovna-hero-v4.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/kremnicka-mincovna-hero-v4.jpg" />
+    </item>
     <item>
       <title>Ježíš Kristus: kazatel z Galileje, který změnil svět</title>
       <link>https://www.mincmistr.cz/blog/jezis-kristus--kazatel-z-galileje--ktery-zmenil-svet/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" length="0" type="image/png" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" medium="image" type="image/png" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" />
-    </item>
-    <item>
-      <title>Maxmilián II.: císař mezi křížem, půlměsícem a tolarem</title>
-      <link>https://www.mincmistr.cz/blog/maxmilian-ii-cisar-mezi-krizem--pulmesicem-a-tolarem/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/blog/maxmilian-ii-cisar-mezi-krizem--pulmesicem-a-tolarem/</guid>
-      <pubDate>Sun, 09 Aug 2026 20:00:17 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" alt="" /><p>Dvanáctého října 1576 ležel v Řezně umírající císař a odmítal poslední svátosti. Žádná zpověď, žádné poslední pomazání. Pro současníky to byla nejsroz...</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" length="0" type="image/png" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/maxmilia__n_ii._ci__sar___mezi_kr__i__z__em__pu__lme__si__cem_a_tolarem.png" />
     </item>
   </channel>
 </rss>
