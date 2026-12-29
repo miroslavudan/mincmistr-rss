@@ -8,9 +8,19 @@
     <link>https://www.mincmistr.cz/blog/</link>
     <description>Články o mincích, bankovkách, historii a sběratelství, tipy a triky ze světa numismatiky – z Mincmistr.cz.</description>
     <language>cs-cz</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:02:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:02:44 +0000</lastBuildDate>
     <generator>generate_rss.py (mincmistr.cz)</generator>
     <atom:link href="https://miroslavudan.github.io/mincmistr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ludvík Jagellonský a bitva u Moháče: smrt, která otevřela trůn Habsburkům</title>
+      <link>https://www.mincmistr.cz/blog/ludvik-jagellonsky-a-bitva-u-mohace--smrt--ktera-otevrela-trun-habsburkum/</link>
+      <guid isPermaLink="true">https://www.mincmistr.cz/blog/ludvik-jagellonsky-a-bitva-u-mohace--smrt--ktera-otevrela-trun-habsburkum/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:20:11 +0000</pubDate>
+      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/ludvik-jagellonsky-hero-v3.jpg" alt="" /><p>Uherskou korunu mu vložili na hlavu, když mu ještě nebyly dva roky, českou ještě před třetími narozeninami. V devíti letech se oženil a osiřel, ve dva...</p>]]></description>
+      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/ludvik-jagellonsky-hero-v3.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/ludvik-jagellonsky-hero-v3.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/ludvik-jagellonsky-hero-v3.jpg" />
+    </item>
     <item>
       <title>Historie Kremnické mincovny v patnácti ikonických mincích</title>
       <link>https://www.mincmistr.cz/blog/historie-kremnicke-mincovny-v-patnacti-ikonickych-mincich/</link>
@@ -200,16 +210,6 @@
       <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/byl_traja__n_opravdu_nejleps__i___z_r__i__msky__ch_ci__sar__u__.png" length="0" type="image/png" />
       <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/byl_traja__n_opravdu_nejleps__i___z_r__i__msky__ch_ci__sar__u__.png" medium="image" type="image/png" />
       <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/byl_traja__n_opravdu_nejleps__i___z_r__i__msky__ch_ci__sar__u__.png" />
-    </item>
-    <item>
-      <title>Ražba pražského groše: jeden den v kutnohorské mincovně</title>
-      <link>https://www.mincmistr.cz/blog/razba-prazskeho-grose--jeden-den-v-kutnohorske-mincovne/</link>
-      <guid isPermaLink="true">https://www.mincmistr.cz/blog/razba-prazskeho-grose--jeden-den-v-kutnohorske-mincovne/</guid>
-      <pubDate>Sun, 16 Aug 2026 13:32:02 +0000</pubDate>
-      <description><![CDATA[<img src="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" alt="" /><p>Zvon u svatého Jakuba se rozezní dřív, než se nad Kutnou Horou objeví světlo. Jan Rotlev, královský mincmistr, je v tu chvíli vzhůru už notnou chvíli....</p>]]></description>
-      <enclosure url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" length="0" type="image/png" />
-      <media:content url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://cdn.myshoptet.com/usr/www.mincmistr.cz/user/articles/images/raz__ba_praz__ske__ho_gros__e_jeden_den_v_kutnohorske___mincovne__.png" />
     </item>
   </channel>
 </rss>
