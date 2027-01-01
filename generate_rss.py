@@ -30,7 +30,9 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import urljoin
+from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 
 import requests
@@ -72,8 +74,6 @@ FEEDS = {
             "tipy a triky ze světa numismatiky – z Mincmistr.cz."
         ),
         "output_path": "feed.xml",
-        # Prázdný blogový feed = chyba parseru, workflow má spadnout.
-        "allow_empty": False,
     },
     # Numismatický věstník – čtrnáctidenní přehled dění v numismatice.
     # Vlastní feed, aby si ho šlo odebírat bez zbytku blogu.
@@ -95,8 +95,6 @@ FEEDS = {
             "nálezy a archeologie, aukce, burzy a výstavy – z Mincmistr.cz."
         ),
         "output_path": "vestnik.xml",
-        # Rubrika je nová a do prvního vydání bude prázdná – to není chyba.
-        "allow_empty": True,
     },
 }
 
@@ -408,6 +406,8 @@ def main() -> int:
     parser.add_argument("--limit", "-n", type=int, default=CONFIG["limit"])
     parser.add_argument("--verbose", "-v", action="store_true")
     args = parser.parse_args()
+    if args.limit < 1:
+        parser.error("Počet článků musí být alespoň 1.")
 
     feed = FEEDS[args.feed]
     output_path = args.output or feed["output_path"]
@@ -437,20 +437,19 @@ def main() -> int:
                     session, url, args.verbose
                 )
             except requests.HTTPError as e:
-                if (
-                    e.response is not None
-                    and e.response.status_code == 404
-                ):
-                    print(f"  stránka neexistuje, končím stránkování")
+                status = e.response.status_code if e.response is not None else "?"
+                if page_num > 1 and status == 404:
+                    print("  Další stránka neexistuje, končím stránkování.")
                     break
-                print(
-                    f"  ❌ HTTP chyba {e.response.status_code if e.response else '?'}: {e}",
-                    file=sys.stderr,
-                )
-                break
+                print(f"  ❌ HTTP {status} při načítání {url}", file=sys.stderr)
+                return 2
             except requests.RequestException as e:
-                print(f"  ❌ chyba stahování: {e}", file=sys.stderr)
-                break
+                print(f"  ❌ Chyba stahování {url} – {e}", file=sys.stderr)
+                return 2
+
+            if not page_articles:
+                print(f"❌ Na {url} se nepodařilo načíst žádné články.", file=sys.stderr)
+                return 2
 
             added = 0
             for art in page_articles:
@@ -475,21 +474,6 @@ def main() -> int:
 
         print(f"  ↳ ze zdroje {name}: {source_count} článků")
 
-    if not all_articles and not feed.get("allow_empty", False):
-        print(
-            "❌ Žádné články se nepodařilo naparsovat. "
-            "Zkontroluj selektor CARD_SELECTOR.",
-            file=sys.stderr,
-        )
-        return 2
-
-    if not all_articles:
-        # Rubrika zatím nemá žádný článek – zapíšeme prázdný, ale validní feed.
-        print(
-            "ℹ Žádné články – zapisuji prázdný feed "
-            "(u této rubriky je to očekávaný stav)."
-        )
-
     # Seřaď od nejnovějšího
     all_articles.sort(
         key=lambda a: a.pub_date or datetime.min.replace(tzinfo=timezone.utc),
@@ -500,9 +484,20 @@ def main() -> int:
     all_articles = all_articles[: args.limit]
 
     rss_xml = build_rss(all_articles, feed)
+    try:
+        items = ET.fromstring(rss_xml).findall("./channel/item")
+    except ET.ParseError as exc:
+        print(f"❌ Neplatné XML – {exc}", file=sys.stderr)
+        return 2
+    if not items or len(items) != len(all_articles):
+        print("❌ Počet položek RSS neodpovídá načteným článkům.", file=sys.stderr)
+        return 2
     out_path = Path(output_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(rss_xml, encoding="utf-8")
+    with TemporaryDirectory(dir=out_path.parent) as tmp:
+        candidate = Path(tmp) / out_path.name
+        candidate.write_text(rss_xml, encoding="utf-8")
+        candidate.replace(out_path)
 
     print(
         f"✔ Hotovo – {len(all_articles)} článků zapsáno do: "

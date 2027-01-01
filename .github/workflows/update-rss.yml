@@ -42,19 +42,30 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Vygenerování RSS feedu blogu
+        id: blog
+        continue-on-error: true
         run: python generate_rss.py --feed blog --output feed.xml --limit 20
 
       - name: Vygenerování RSS feedu Numismatického věstníku
+        id: vestnik
+        continue-on-error: true
         run: python generate_rss.py --feed vestnik --output vestnik.xml --limit 20
 
       - name: Commit & push (pokud se feed změnil)
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml vestnik.xml
+          if [[ "${{ steps.blog.outcome }}" == success ]]; then git add feed.xml; fi
+          if [[ "${{ steps.vestnik.outcome }}" == success ]]; then git add vestnik.xml; fi
           if git diff --staged --quiet; then
             echo "Žádné změny ve feedu – nic neukládám."
           else
             git commit -m "chore: update RSS feeds [skip ci]"
             git push
           fi
+
+      - name: Nahlášení neúplné aktualizace
+        if: steps.blog.outcome != 'success' || steps.vestnik.outcome != 'success'
+        run: |
+          echo "::error::Blog – ${{ steps.blog.outcome }}. Věstník – ${{ steps.vestnik.outcome }}. U neúspěšného zdroje zůstává poslední uložená verze."
+          exit 1

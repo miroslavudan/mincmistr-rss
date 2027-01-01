@@ -17,13 +17,15 @@ a jsou publikované zdarma přes GitHub Pages:
 - `https://miroslavudan.github.io/mincmistr-rss/feed.xml`
 - `https://miroslavudan.github.io/mincmistr-rss/vestnik.xml`
 
-**Věstník je nová rubrika** – dokud v ní nevyjde první číslo, je `vestnik.xml`
-prázdný, ale validní; workflow kvůli tomu nespadne (`allow_empty`). Blogový
-feed naopak prázdný být nesmí – tam prázdný výsledek znamená rozbitý parser
-a workflow zčervená.
+**Obě aktualizace jsou nezávislé.** Při chybě stahování, prázdném výpisu
+nebo vadném XML zůstane dotčený soubor beze změny. Výjimkou je HTTP 404
+na další stránce, která značí konec archivu. Blog vyžaduje obě rubriky.
+GitHub Actions zveřejní úspěšný výsledek a při selhání kteréhokoli zdroje
+označí celý běh jako neúspěšný. Příští běh zkusí znovu oba zdroje.
 
-Nový feed se přidá do `FEEDS` v `generate_rss.py` a jedním krokem
-do `.github/workflows/update-rss.yml`.
+Lokální kontrola po instalaci závislostí – `python -m unittest`.
+Při přidání feedu uprav `FEEDS` v `generate_rss.py`, generování, výběr
+souborů k uložení i závěrečnou kontrolu v `.github/workflows/update-rss.yml`.
 
 ---
 
